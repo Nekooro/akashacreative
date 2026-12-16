@@ -1,4 +1,3 @@
-import { cacheLife } from "next/cache";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import {
   CATEGORY_LABELS,
@@ -319,8 +318,6 @@ const WORK_SELECT =
 
 export const worksRepository: WorkRepository = {
   async list() {
-    "use cache";
-    cacheLife("minutes");
     const supabase = getSupabaseClient();
     if (!supabase) return works.filter((w) => w.published);
 
@@ -340,8 +337,6 @@ export const worksRepository: WorkRepository = {
     return (data as DbWorkRow[]).map(mapWork);
   },
   async listFeatured() {
-    "use cache";
-    cacheLife("minutes");
     const supabase = getSupabaseClient();
     if (!supabase) return works.filter((w) => w.published && w.isFeatured);
 
@@ -362,8 +357,6 @@ export const worksRepository: WorkRepository = {
     return (data as DbWorkRow[]).map(mapWork);
   },
   async getBySlug(slug: string) {
-    "use cache";
-    cacheLife("minutes");
     const supabase = getSupabaseClient();
     if (!supabase) {
       return works.find((w) => w.published && w.slug === slug) ?? null;

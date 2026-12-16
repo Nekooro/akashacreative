@@ -10,6 +10,8 @@ import { PenArrowNote, PenSwoosh } from "@/components/ui/pen-mark";
 import { JourneyTimeline } from "@/components/about/journey-timeline";
 import { ToolsMarquee } from "@/components/about/tools-marquee";
 
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   title: "About Us",
   description:

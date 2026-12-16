@@ -1,4 +1,3 @@
-import { cacheLife } from "next/cache";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import type { Testimonial, TestimonialRepository } from "./types";
 
@@ -28,8 +27,6 @@ function mapRow(row: DbTestimonialRow): Testimonial {
 
 export const testimonialsRepository: TestimonialRepository = {
   async listPublished() {
-    "use cache";
-    cacheLife("minutes");
     const supabase = getSupabaseClient();
     if (!supabase) return [];
 

@@ -11,9 +11,7 @@ interface WorkDetailProps {
   params: Promise<{ slug: string }>;
 }
 
-// Fully prerendered via generateStaticParams; params access is not a real
-// blocking fetch, so allow a blocking route instead of an empty shell.
-export const instant = false;
+export const revalidate = 60;
 
 export async function generateStaticParams() {
   const works = await worksRepository.list();

@@ -14,6 +14,8 @@ import { Reveal } from "@/components/ui/reveal";
 import { PenArrowNote, PenOval, PenSwoosh } from "@/components/ui/pen-mark";
 import WaveMesh from "@/components/ui/wave-mesh";
 
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
 };

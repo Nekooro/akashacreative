@@ -3,6 +3,8 @@ import { worksRepository } from "@/lib/repositories/works.repo";
 import { WorksGrid } from "@/components/works/works-grid";
 import { Sheet } from "@/components/ui/sheet";
 
+export const revalidate = 60;
+
 export const metadata: Metadata = {
   title: "Our Works",
   description:

@@ -1,4 +1,3 @@
-import { cacheLife } from "next/cache";
 import { metrics as staticMetrics, site } from "@/data/static/site";
 import { getSupabaseClient } from "@/lib/supabase/client";
 import type {
@@ -32,8 +31,6 @@ const DEFAULT_CONFIG: SiteConfigData = {
 
 export const siteConfigRepository: SiteConfigRepository = {
   async get() {
-    "use cache";
-    cacheLife("minutes");
     const supabase = getSupabaseClient();
     if (!supabase) return DEFAULT_CONFIG;
 
