@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 774.2 322.15">
+  <defs>
+    <style>
+      .cls-1 {
+        font-family: GoogleSans-Italic, 'Google Sans';
+        font-size: 92.72px;
+        font-style: italic;
+      }
+
+      .cls-1, .cls-2 {
+        fill: #9b2c2c;
+      }
+
+      .cls-3 {
+        letter-spacing: .12em;
+      }
+
+      .cls-2 {
+        font-family: Inter18pt-ExtraBold, 'Inter 18pt';
+        font-size: 176.16px;
+        font-weight: 700;
+        letter-spacing: .13em;
+      }
+
+      .cls-4 {
+        letter-spacing: .12em;
+      }
+
+      .cls-5 {
+        letter-spacing: .13em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <text class="cls-2" transform="translate(6.06 152.16)"><tspan x="0" y="0">Akasha</tspan></text>
+      <text class="cls-1" transform="translate(0 233.6)"><tspan class="cls-5" x="0" y="0">C</tspan><tspan class="cls-4" x="80.11" y="0">r</tspan><tspan class="cls-5" x="125.82" y="0">e</tspan><tspan class="cls-3" x="190.07" y="0">a</tspan><tspan class="cls-5" x="250.15" y="0">tive.</tspan></text>
+    </g>
+  </g>
+</svg>
