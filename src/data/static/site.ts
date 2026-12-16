@@ -1,7 +1,7 @@
 export const site = {
   name: "Akasha Creative",
-  domain: "akashacreative.my.id",
-  url: "https://akashacreative.my.id",
+  domain: "akasha-creative.my.id",
+  url: "https://akasha-creative.my.id",
   tagline: "Where Precision Engineering Meets Visual Craft.",
   description:
     "Akasha Creative is a multidisciplinary creative and tech studio delivering end-to-end fullstack systems, visual storytelling, and live broadcast engineering. Based in Indonesia, working worldwide.",
