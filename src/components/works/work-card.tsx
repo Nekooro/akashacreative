@@ -1,8 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { categoryLabel } from "@/lib/repositories/works.repo";
+import { categoryLabel, type Work } from "@/lib/repositories/types";
 import { coverOf, resolveMediaUrl } from "@/lib/media";
-import type { Work } from "@/lib/repositories/types";
 
 export function WorkCard({ work }: { work: Work }) {
   const cover = coverOf(work);

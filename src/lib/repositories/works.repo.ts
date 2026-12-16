@@ -1,25 +1,17 @@
 import { cacheLife } from "next/cache";
 import { getSupabaseClient } from "@/lib/supabase/client";
-import type {
-  CategoryLabel,
-  MediaProvider,
-  MediaType,
-  Work,
-  WorkCategory,
-  WorkMedia,
-  WorkRepository,
+import {
+  CATEGORY_LABELS,
+  categoryLabel,
+  type MediaProvider,
+  type MediaType,
+  type Work,
+  type WorkCategory,
+  type WorkMedia,
+  type WorkRepository,
 } from "./types";
 
-export const CATEGORY_LABELS: CategoryLabel[] = [
-  { category: "fullstack", label: "Fullstack Architect", short: "Fullstack" },
-  { category: "photography", label: "Photography", short: "Photo" },
-  { category: "videography", label: "Videography", short: "Video" },
-  { category: "live-streaming", label: "Live Streaming", short: "Live" },
-];
-
-export function categoryLabel(category: Work["category"]): string {
-  return CATEGORY_LABELS.find((c) => c.category === category)?.label ?? category;
-}
+export { CATEGORY_LABELS, categoryLabel };
 
 const media = (
   workId: string,

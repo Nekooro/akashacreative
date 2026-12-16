@@ -95,3 +95,14 @@ export interface CategoryLabel {
   label: string;
   short: string;
 }
+
+export const CATEGORY_LABELS: CategoryLabel[] = [
+  { category: "fullstack", label: "Fullstack Architect", short: "Fullstack" },
+  { category: "photography", label: "Photography", short: "Photo" },
+  { category: "videography", label: "Videography", short: "Video" },
+  { category: "live-streaming", label: "Live Streaming", short: "Live" },
+];
+
+export function categoryLabel(category: WorkCategory): string {
+  return CATEGORY_LABELS.find((c) => c.category === category)?.label ?? category;
+}

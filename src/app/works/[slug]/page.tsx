@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { worksRepository, categoryLabel } from "@/lib/repositories/works.repo";
+import { categoryLabel } from "@/lib/repositories/types";
+import { worksRepository } from "@/lib/repositories/works.repo";
 import { MediaGallery } from "@/components/works/media-gallery";
 import { JsonLd } from "@/components/seo/json-ld";
 import { site } from "@/data/static/site";

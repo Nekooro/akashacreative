@@ -2,8 +2,11 @@
 
 import { useState } from "react";
 import { WorkCard } from "./work-card";
-import { CATEGORY_LABELS } from "@/lib/repositories/works.repo";
-import type { Work, WorkCategory } from "@/lib/repositories/types";
+import {
+  CATEGORY_LABELS,
+  type Work,
+  type WorkCategory,
+} from "@/lib/repositories/types";
 import { cn } from "@/lib/utils";
 
 type Filter = "all" | WorkCategory;
